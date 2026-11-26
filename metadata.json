@@ -1,0 +1,8 @@
+{
+  "name": "Founding World: Riverbend",
+  "description": "An interactive cozy fantasy field book and crafting station prototype for Founding World: Riverbend, with a collapsible Prototype Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
